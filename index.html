@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Editor de Reels — Guia | NutriAcademy</title>
-<meta name="description" content="Como instalar e usar o Editor de Reels da NutriAcademy na aba Code do Claude: do primeiro vídeo aos efeitos.">
+<title>Estúdio NutriAcademy — Guia | NutriAcademy</title>
+<meta name="description" content="Como instalar e usar o Estúdio NutriAcademy na aba Code do Claude: vídeos, Reels de lives e aulas, capas, fotos e kit da marca.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b1b1b'/%3E%3Cpath d='M11 8l10 8-10 8' stroke='%23BDA958' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -185,6 +185,28 @@
     .copiar p { padding-right: 0; padding-top: 34px; }
     .topo .baixar-mini { display: none; }
   }
+
+  /* Tabelas */
+  .tabela { width: 100%; overflow-x: auto; margin: 8px 0 18px; border: 1px solid var(--linha); border-radius: 12px; background: var(--cartao); }
+  .tabela table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  .tabela th { text-align: left; background: var(--preto); color: var(--dourado); font-weight: 600; padding: 10px 14px; }
+  .tabela td { padding: 10px 14px; border-top: 1px solid var(--linha); vertical-align: top; }
+  .tabela td:first-child { font-weight: 600; white-space: nowrap; }
+  .novidades { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; margin: 28px 0 0; padding: 0; list-style: none; }
+  .novidades li { border: 1px solid #4a4536; border-radius: 12px; padding: 12px 14px; font-size: 14px; color: #e9e6dc; }
+  .novidades b { display: block; color: var(--dourado); font-size: 15px; margin-bottom: 2px; }
+  .indice .grupo { display: block; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--texto-2); margin: 12px 0 2px 14px; }
+  @media (max-width: 860px) { .indice .grupo { margin-left: 0; } .tabela td:first-child { white-space: normal; } }
+  @media (max-width: 600px) {
+    .tabela { border: 0; background: none; overflow: visible; }
+    .tabela table, .tabela tbody, .tabela tr, .tabela td { display: block; width: 100%; }
+    .tabela tr:first-child { display: none; }
+    .tabela tr { background: var(--cartao); border: 1px solid var(--linha); border-radius: 12px; margin-bottom: 10px; overflow: hidden; }
+    .tabela td { border-top: 0; padding: 4px 14px; }
+    .tabela td:first-child { background: var(--preto); color: var(--dourado); padding: 10px 14px; margin-bottom: 6px; }
+    .tabela td:last-child { padding-bottom: 12px; }
+    .tabela td[data-rotulo]:not(:first-child)::before { content: attr(data-rotulo) ": "; font-weight: 600; color: var(--texto-2); }
+  }
 </style>
 </head>
 <body>
@@ -192,23 +214,30 @@
 <header class="topo">
   <div class="topo-inner">
     <a href="#inicio" aria-label="NutriAcademy — início"><img src="logo-nutriacademy.png" alt="NutriAcademy"></a>
-    <a class="baixar-mini" href="editor-reels-code.zip" download>Baixar a Skill</a>
+    <a class="baixar-mini" href="estudio-nutriacademy.zip" download>Baixar a Skill</a>
   </div>
 </header>
 
 <section class="capa" id="inicio">
   <div class="capa-inner">
     <span class="selo">Guia</span>
-    <h1>Editor de Reels <span>com o Claude</span></h1>
-    <p>Você manda um vídeo para o Claude e recebe de volta um Reel pronto: sem pausas, em 9:16, com legenda animada, música e efeitos. Instala uma vez e, depois, é só conversar.</p>
+    <h1>Estúdio NutriAcademy <span>com o Claude</span></h1>
+    <p>Você manda um vídeo e recebe um Reel pronto, com legenda, música, capa e a identidade da sua marca. Manda uma foto e recebe no formato certo do Instagram, com cor corrigida e, se quiser, fundo trocado. Instala uma vez e, depois, é só conversar.</p>
     <div class="botoes">
-      <a class="btn btn-principal" href="editor-reels-code.zip" download>
+      <a class="btn btn-principal" href="estudio-nutriacademy.zip" download>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
         Baixar a Skill (.zip)
       </a>
       <a class="btn btn-sec" href="#antes">Ver o passo a passo</a>
     </div>
-    <p class="nota-capa">Arquivo editor-reels-code.zip · cerca de 110 KB</p>
+    <p class="nota-capa">Arquivo estudio-nutriacademy.zip · cerca de 330 KB · já tinha a versão anterior? <a href="#atualizar" style="color:var(--dourado)">Veja como atualizar</a></p>
+    <ul class="novidades">
+      <li><b>Fotos</b>Formatos do Instagram, cor e fundo com IA</li>
+      <li><b>Kit da marca</b>Suas cores, logo, fonte e @ em tudo</li>
+      <li><b>Live em Reels</b>Uma aula longa vira vários Reels</li>
+      <li><b>Capa do Reels</b>Melhor quadro e título fora do rosto</li>
+      <li><b>Formatos</b>Reels, feed, quadrado e YouTube</li>
+    </ul>
   </div>
 </section>
 
@@ -219,8 +248,14 @@
       <li><a href="#antes">Antes de começar</a></li>
       <li><a href="#passo1">1. Abrir a aba Code</a></li>
       <li><a href="#passo2">2. Instalar a Skill</a></li>
-      <li><a href="#passo3">3. A primeira edição</a></li>
-      <li><a href="#pedidos">Pedidos prontos</a></li>
+      <li><a href="#passo3">3. A primeira conversa</a></li>
+      <li><a href="#faz">O que o Estúdio faz</a></li>
+      <li><a href="#video">Vídeo curto</a></li>
+      <li><a href="#formatos">Formatos de vídeo</a></li>
+      <li><a href="#longo">Live e aula em Reels</a></li>
+      <li><a href="#capa">Capa do Reels</a></li>
+      <li><a href="#fotos">Fotos</a></li>
+      <li><a href="#marca">Kit da marca</a></li>
       <li><a href="#gravar">Dicas para gravar</a></li>
       <li><a href="#faq">Perguntas frequentes</a></li>
     </ol>
@@ -236,20 +271,20 @@
       <p>Você precisa de quatro coisas. Toque em cada item para marcar.</p>
       <ul class="checklist">
         <li><b>Plano pago do Claude</b> (Pro ou superior), o mesmo que você já usa para páginas de vendas.</li>
-        <li><b>App do Claude instalado no computador</b> (Mac ou Windows). O editor não funciona no celular nem no site claude.ai.</li>
-        <li><b>O arquivo <code>editor-reels-code.zip</code></b>, baixado pelo botão desta página. Deixe-o na pasta Downloads.</li>
-        <li><b>Internet e uns 2 GB livres</b> no computador, para a instalação da primeira vez.</li>
+        <li><b>App do Claude instalado no computador</b> (Mac ou Windows). O Estúdio não funciona no celular nem no site claude.ai.</li>
+        <li><b>O arquivo <code>estudio-nutriacademy.zip</code></b>, baixado pelo botão desta página. Deixe-o na pasta Downloads.</li>
+        <li><b>Internet e uns 3 GB livres</b> no computador. A instalação baixa cerca de 1 GB na primeira vez.</li>
       </ul>
-      <div class="dica"><b>Dica:</b> crie uma pasta chamada <b>Reels</b> na sua Área de Trabalho e guarde nela os vídeos que quer editar. Os vídeos prontos vão aparecer na mesma pasta.</div>
+      <div class="dica"><b>Dica:</b> crie uma pasta chamada <b>Estúdio</b> na sua Área de Trabalho e guarde nela os vídeos e fotos que quer editar. Os arquivos prontos aparecem ao lado dos originais.</div>
     </section>
 
     <section id="passo1">
       <h2><span class="num">1</span>Abrir a aba Code</h2>
-      <p>A aba Code é a parte do app em que o Claude trabalha direto no seu computador. É por isso que ele consegue editar vídeos lá.</p>
+      <p>A aba Code é a parte do app em que o Claude trabalha direto no seu computador. É por isso que ele consegue editar vídeos e fotos lá.</p>
       <ol class="passos">
         <li>Abra o <b>app do Claude</b> no computador (o ícone laranja, não o site).</li>
         <li>No alto do app, troque de <b>Chat</b> para <b>Code</b>.</li>
-        <li>Comece uma nova conversa. Se o app pedir uma pasta, escolha a pasta <b>Reels</b> que você criou na Área de Trabalho.</li>
+        <li>Comece uma nova conversa. Se o app pedir uma pasta, escolha a pasta <b>Estúdio</b> que você criou na Área de Trabalho.</li>
       </ol>
       <p>Na aba Code, o Claude pede sua autorização antes de fazer algo no computador. Quando aparecer um botão como <b>Permitir</b> para os passos deste guia, pode aceitar.</p>
     </section>
@@ -259,43 +294,78 @@
       <p>Você não precisa abrir pastas escondidas: o próprio Claude instala a Skill.</p>
       <div class="baixar-card">
         <span>Ainda não baixou? Baixe o arquivo da Skill:</span>
-        <a class="btn" href="editor-reels-code.zip" download>Baixar editor-reels-code.zip</a>
+        <a class="btn" href="estudio-nutriacademy.zip" download>Baixar estudio-nutriacademy.zip</a>
       </div>
       <ol class="passos">
-        <li>Arraste o arquivo <b><code>editor-reels-code.zip</code></b> da pasta Downloads para dentro da conversa na aba Code.</li>
+        <li>Arraste o arquivo <b><code>estudio-nutriacademy.zip</code></b> da pasta Downloads para dentro da conversa na aba Code.</li>
         <li>Copie e cole esta mensagem, e envie:
-          <div class="copiar"><p>Instale esta skill como skill pessoal do Claude Code. Descompacte o editor-reels-code.zip e coloque o conteúdo da pasta editor-reels-code em ~/.claude/skills/editor-reels (no Windows: %USERPROFILE%\.claude\skills\editor-reels), de forma que o arquivo SKILL.md fique direto dentro de editor-reels. Depois confirme que a skill editor-reels está disponível.</p><button type="button">Copiar</button></div>
+          <div class="copiar"><p>Instale esta skill como skill pessoal do Claude Code. Descompacte o estudio-nutriacademy.zip e coloque o conteúdo da pasta estudio-nutriacademy em ~/.claude/skills/estudio-nutriacademy (no Windows: %USERPROFILE%\.claude\skills\estudio-nutriacademy), de forma que o arquivo SKILL.md fique direto dentro de estudio-nutriacademy. Depois confirme que a skill estudio-nutriacademy está disponível.</p><button type="button">Copiar</button></div>
         </li>
         <li>Aceite os pedidos de permissão. Em menos de um minuto o Claude avisa que a Skill está instalada.</li>
         <li>Abra <b>uma conversa nova</b> na aba Code. É nela que você vai editar.</li>
       </ol>
       <p>Se o Claude disser que não encontra a Skill na conversa nova, feche e abra o app do Claude e tente de novo. O Claude Code guarda as skills pessoais nesse endereço, segundo a <a href="https://code.claude.com/docs/en/skills" target="_blank" rel="noopener">documentação oficial</a>.</p>
+
+      <h3 id="atualizar">Já tinha a versão anterior?</h3>
+      <p>Remova a versão antiga para não ficar com duas Skills parecidas. O próprio Claude faz isso: baixe o arquivo novo, arraste-o para uma conversa na aba Code e envie:</p>
+      <div class="copiar"><p>Atualize para o Estúdio NutriAcademy: apague a skill antiga em ~/.claude/skills/editor-reels, instale este estudio-nutriacademy.zip em ~/.claude/skills/estudio-nutriacademy (com o SKILL.md direto dentro dessa pasta) e rode o instalador da skill nova para acrescentar as ferramentas de foto. Não apague a pasta ~/.editor-reels.</p><button type="button">Copiar</button></div>
+      <p>O instalador só baixa o que falta. Suas correções de legenda e as músicas já baixadas continuam guardadas no seu computador. Depois de atualizar, abra uma conversa nova.</p>
     </section>
 
     <section id="passo3">
-      <h2><span class="num">3</span>A primeira edição (cerca de 10 minutos)</h2>
-      <p>Na primeira vez, o Claude prepara o editor no seu computador antes de editar. Isso leva uns 10 minutos e só acontece uma vez.</p>
+      <h2><span class="num">3</span>A primeira conversa (cerca de 10 minutos)</h2>
+      <p>Na primeira vez, o Claude prepara o Estúdio no seu computador e monta o seu kit da marca. Isso só acontece uma vez.</p>
       <ol class="passos">
         <li>Na conversa nova, arraste um vídeo curto (de 30 s a 1 min) e escreva: <b>"Edita esse vídeo para o Reels."</b></li>
-        <li>O Claude avisa que vai preparar o editor. Aceite as permissões. Ele instala o programa de vídeo e o de transcrição da fala (cerca de 1 GB de download).</li>
+        <li>O Claude avisa que vai preparar o editor. Aceite as permissões. Ele instala os programas de vídeo, de transcrição da fala e de fotos (cerca de 1 GB de download).</li>
         <li>Se o computador pedir algo antes:
           <ul class="lista">
             <li><b>Mac:</b> pode abrir uma janela pedindo para instalar "ferramentas de linha de comando". Clique em <b>Instalar</b> e espere terminar.</li>
             <li><b>Windows:</b> o Claude pode precisar instalar o Python. Aceite a instalação quando o Windows perguntar.</li>
           </ul>
         </li>
-        <li>Depois da instalação, o Claude edita o vídeo, confere uma imagem de prévia e abre o resultado para você assistir.</li>
+        <li>O Claude pergunta os dados do seu <b>kit da marca</b> numa mensagem só. Responda e, se tiver, arraste o logo e a fonte junto.</li>
+        <li>Ele edita o vídeo, confere uma imagem de prévia e abre o resultado para você assistir.</li>
       </ol>
-      <p>O vídeo pronto fica na mesma pasta do original, com <code>_reel</code> no fim do nome. Por exemplo: <code>meu-video_reel.mp4</code>.</p>
-      <p>Das próximas vezes, o Claude vai direto para a edição.</p>
+
+      <h3>O kit da marca</h3>
+      <p>O kit guarda a sua identidade visual e é aplicado sozinho em todos os vídeos, capas e fotos. Você responde uma vez:</p>
+      <div class="tabela"><table>
+        <tr><th>O que o Claude pergunta</th><th>Exemplo</th><th>Onde aparece</th></tr>
+        <tr><td>Nome</td><td>Dra. Ana Souza</td><td>Apresentação no vídeo</td></tr>
+        <tr><td>Profissão ou registro</td><td>Nutricionista · CRN 0000</td><td>Embaixo do nome</td></tr>
+        <tr><td>@ do Instagram</td><td>@ana.nutri</td><td>Fotos e vídeos</td></tr>
+        <tr><td>Cor principal (e secundária)</td><td>verde-escuro, ou #1F6F5C</td><td>Legenda, chamada, barra, faixas de texto</td></tr>
+        <tr><td>Logo (PNG)</td><td>logo.png, de preferência com fundo transparente</td><td>Canto do vídeo, capas e fotos</td></tr>
+        <tr><td>Fonte da marca</td><td>MinhaFonte.ttf ou .otf, se tiver</td><td>Legendas e textos</td></tr>
+        <tr><td>Estilo de cor</td><td>vivo, quente, natural, se quiser</td><td>Cor dos vídeos e fotos</td></tr>
+      </table></div>
+      <p>Pode dizer a cor com palavras: o Claude converte para o código. O vídeo pronto fica ao lado do original, com <code>_reel</code> no fim do nome. Das próximas vezes, o Claude vai direto para a edição.</p>
     </section>
 
-    <section id="pedidos">
-      <h2>Pedidos prontos para copiar</h2>
+    <section id="faz">
+      <h2>O que o Estúdio faz</h2>
+      <p>Tudo é pedido em português, na conversa. As áreas abaixo podem ser combinadas num mesmo pedido.</p>
+      <div class="tabela"><table>
+        <tr><th>Área</th><th>O que faz</th></tr>
+        <tr><td>Vídeo curto</td><td>Corta pausas, enquadra, coloca legenda automática com a palavra falada em destaque, música, zoom de ênfase e logo</td></tr>
+        <tr><td>Formatos de vídeo</td><td>Vertical 9:16 (Reels, TikTok, Shorts, Stories), feed 4:5, quadrado 1:1 e horizontal 16:9 (YouTube, aulas, webinar). Legenda, textos e capa se ajustam a cada formato</td></tr>
+        <tr><td>Live e aula em Reels</td><td>Assiste uma live, aula ou palestra, sugere de 3 a 5 trechos de 30 a 75 s com título e motivo, e edita os que você aprovar. O recorte vertical segue o rosto e aproxima a imagem sozinho</td></tr>
+        <tr><td>Capa do Reels</td><td>Escolhe o quadro com rosto nítido e olhos abertos, coloca o título fora do rosto e mostra como a capa fica no grid do perfil</td></tr>
+        <tr><td>Fotos</td><td>Formatos do Instagram mantendo o rosto no enquadramento, correção de cor, estilos, remoção, troca ou desfoque de fundo com IA, texto em faixa com a cor da marca, logo e @, várias fotos de uma vez. Aceita foto do iPhone (HEIC)</td></tr>
+        <tr><td>Kit da marca</td><td>Aplica sozinho seu nome, registro, @, cores, logo, fonte e estilo de cor em vídeos, capas e fotos</td></tr>
+        <tr><td>Efeitos de vídeo</td><td>Transições entre clipes (dissolver, fade, varredura, deslizar, zoom, glitch), estilos de cor, troca de fundo verde, desfoque de área, câmera lenta, time-lapse, estabilização, granulado, vinheta</td></tr>
+        <tr><td>Textos no vídeo</td><td>Título animado, apresentação com nome, chamada final, barra de progresso, palavras em destaque</td></tr>
+        <tr><td>Som</td><td>Músicas da biblioteca NutriAcademy por clima (calma, animada, inspiradora, corporativa), redução de ruído, voz mais clara ou encorpada, eco</td></tr>
+      </table></div>
+    </section>
+
+    <section id="video">
+      <h2>Pedidos prontos: vídeo curto</h2>
       <p>Arraste o vídeo para a conversa e cole um dos pedidos abaixo. Troque o que estiver entre colchetes. Pode misturar pedidos numa mensagem só.</p>
 
       <h3>Pacote básico (comece por aqui)</h3>
-      <div class="copiar"><p>Edita esse vídeo para o Reels: corta as pausas, coloca legenda automática, música de fundo calma e zoom de ênfase.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>Edita esse vídeo para o Reels: corta as pausas, coloca legenda automática, música de fundo calma, zoom de ênfase e a capa com o título "[3 erros que afastam pacientes]".</p><button type="button">Copiar</button></div>
 
       <h3>Música por clima</h3>
       <ul class="chips"><li>calma</li><li>animada</li><li>inspiradora</li><li>corporativa</li></ul>
@@ -303,7 +373,8 @@
       <div class="copiar"><p>Gostei, mas troca a música por outra do mesmo clima.</p><button type="button">Copiar</button></div>
 
       <h3>Título, apresentação e chamada final</h3>
-      <div class="copiar"><p>Coloca o título "[3 erros que fazem seu paciente desistir]" no começo, meu nome "[Dra. Ana Souza]" com "[Nutricionista · @ana.nutri]" embaixo, a chamada "[Comente EU QUERO]" no final e uma barra de progresso.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>Coloca o título "[3 erros que fazem seu paciente desistir]" no começo, minha apresentação com nome e registro, a chamada "[Comente EU QUERO]" no final e uma barra de progresso.</p><button type="button">Copiar</button></div>
+      <p>A apresentação usa o nome e o registro do seu kit da marca.</p>
 
       <h3>Juntar vários clipes com transição</h3>
       <div class="copiar"><p>Junta esses 3 vídeos nessa ordem, com transição de dissolver entre eles.</p><button type="button">Copiar</button></div>
@@ -321,37 +392,121 @@
 
       <h3>Mais pedidos que funcionam</h3>
       <ul class="lista">
-        <li>"Coloca meu logo no canto" (arraste o PNG do logo junto).</li>
         <li>"Tira o chiado do áudio e deixa minha voz mais clara."</li>
         <li>"Deixa em câmera lenta o trecho em que eu falo [tal frase]."</li>
         <li>"Borra o documento que aparece no começo."</li>
         <li>"Troca o fundo verde por esta imagem" (arraste a imagem junto).</li>
+        <li>"Faz esse sem o logo."</li>
         <li>"Quais efeitos você consegue colocar?"</li>
       </ul>
     </section>
 
-    <section id="gravar">
-      <h2>Dicas para gravar vídeos que editam melhor</h2>
+    <section id="formatos">
+      <h2>Pedidos prontos: formatos de vídeo</h2>
+      <p>Se você não disser o formato, o vídeo sai na vertical (9:16). Diga onde vai publicar e o Claude escolhe o formato certo.</p>
+      <div class="tabela"><table>
+        <tr><th>Onde vai publicar</th><th>Formato</th></tr>
+        <tr><td>Reels, TikTok, Stories, Shorts, status do WhatsApp</td><td>Vertical 9:16 (padrão)</td></tr>
+        <tr><td>Feed do Instagram ou Facebook</td><td>Feed 4:5</td></tr>
+        <tr><td>Post quadrado, LinkedIn</td><td>Quadrado 1:1</td></tr>
+        <tr><td>YouTube, aula de curso, webinar, apresentação</td><td>Horizontal 16:9</td></tr>
+      </table></div>
+      <div class="copiar"><p>Faz uma versão desse vídeo para o feed do Instagram, no formato 4:5.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>Edita essa aula para o YouTube, na horizontal: corta as pausas com cuidado, limpa o áudio e coloca legenda. Sem música.</p><button type="button">Copiar</button></div>
+      <p>Se o vídeo foi gravado em pé no celular e você pede a versão horizontal, ele aparece inteiro, com fundo desfocado nas laterais.</p>
+    </section>
+
+    <section id="longo">
+      <h2>Pedidos prontos: live e aula em vários Reels</h2>
+      <p>Mande uma live, aula, palestra ou entrevista e receba de 3 a 5 Reels prontos. Funciona assim:</p>
+      <ol class="passos">
+        <li>O Claude assiste o vídeo inteiro (transcreve a fala). Isso leva de um quarto à metade da duração do vídeo: uma palestra de 43 minutos levou 17 minutos num Mac de teste.</li>
+        <li>Ele propõe de 3 a 5 trechos de 30 a 75 segundos, cada um com o tempo, um título sugerido e o motivo de ser um bom Reel.</li>
+        <li>Você aprova, troca ou pede outros trechos.</li>
+        <li>Ele edita os aprovados: na vertical, seguindo o seu rosto, com legenda, capa e o seu kit da marca.</li>
+      </ol>
+      <div class="copiar"><p>Essa é a gravação da minha live de ontem. Escolhe os melhores trechos para Reels e me mostra antes de editar.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>Gostei dos trechos 1 e 3. Edita os dois com música inspiradora e capa.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>No trecho 2 aparecem eu e a convidada. Deixa o quadro inteiro, sem cortar ninguém.</p><button type="button">Copiar</button></div>
+      <p>Para a lista de trechos, o Claude prioriza começos com gancho forte (pergunta, número, erro comum), dicas práticas completas e frases de impacto.</p>
+    </section>
+
+    <section id="capa">
+      <h2>Pedidos prontos: capa do Reels</h2>
+      <p>A capa sai junto com o vídeo quando você pede. O Claude escolhe o melhor quadro (rosto nítido, olhos abertos), coloca o título fora do rosto e gera uma prévia de como fica no grid do perfil.</p>
+      <div class="copiar"><p>Faz a capa desse Reel com o título "[Pare de errar no café da manhã]".</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>Me dá 3 opções de título curto para a capa.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>Na capa, me recorta e coloca sobre a cor da minha marca.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>Não gostei da minha expressão na capa. Usa outro momento do vídeo.</p><button type="button">Copiar</button></div>
+      <p>Títulos curtos funcionam melhor: até 6 palavras, com uma promessa ou curiosidade. Se o vídeo já tiver legenda gravada, peça a capa junto com a edição, a partir do vídeo original.</p>
+    </section>
+
+    <section id="fotos">
+      <h2>Pedidos prontos: fotos</h2>
+      <p>Arraste uma ou várias fotos (ou uma pasta inteira) para a conversa. As fotos prontas ficam numa pasta <b>editadas</b> ao lado das originais.</p>
+
+      <h3>Formato do Instagram</h3>
+      <div class="copiar"><p>Deixa essa foto no formato do feed do Instagram, com a cor corrigida.</p><button type="button">Copiar</button></div>
+      <p>Formatos:</p>
+      <ul class="chips"><li>feed 4:5 (padrão)</li><li>quadrado</li><li>story 9:16</li><li>paisagem</li></ul>
+      <p>O recorte mantém o rosto bem posicionado.</p>
+
+      <h3>Fundo com IA</h3>
+      <div class="copiar"><p>Tira o fundo dessa foto e coloca a cor da minha marca.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>Desfoca o fundo dessa foto, como no modo retrato.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>Troca o fundo por esta imagem do consultório.</p><button type="button">Copiar</button></div>
+      <p>Na primeira vez, o Claude baixa um modelo de cerca de 170 MB. Depois, cada foto leva de 5 a 30 segundos. Funciona com pessoas, pratos, produtos e objetos.</p>
+
+      <h3>Texto, logo e @</h3>
+      <div class="copiar"><p>Coloca o texto "[Agende sua consulta]" embaixo, numa faixa com a cor da marca, com meu logo e meu @.</p><button type="button">Copiar</button></div>
+
+      <h3>Várias fotos no mesmo padrão</h3>
+      <div class="copiar"><p>Edita todas as fotos dessa pasta para story, com o estilo quente e meu @ no canto.</p><button type="button">Copiar</button></div>
+
+      <h3>Mais pedidos que funcionam</h3>
       <ul class="lista">
-        <li><b>Grave na vertical</b> e <b>sem legenda</b> no app da câmera ou do Instagram. Se o vídeo já tiver legenda gravada, o editor não coloca outra por cima.</li>
-        <li><b>Fale perto do celular e num lugar silencioso.</b> A legenda automática acerta mais, e o corte de pausas fica mais preciso.</li>
+        <li>"Deixa essa foto mais nítida e mais viva."</li>
+        <li>"Coloca um granulado leve e bordas escuras."</li>
+        <li>"Aplica este filtro .cube nas fotos" (arraste o arquivo junto).</li>
+      </ul>
+      <p>Aceita fotos do iPhone (HEIC), JPG, PNG e WEBP.</p>
+    </section>
+
+    <section id="marca">
+      <h2>Pedidos prontos: kit da marca</h2>
+      <div class="copiar"><p>Me mostra como está o meu kit da marca.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>Troca a cor principal da minha marca para [dourado] e usa este logo novo.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>Faz esse vídeo sem o logo e sem o estilo de cor da marca.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>Apaga o meu kit da marca e vamos configurar de novo.</p><button type="button">Copiar</button></div>
+    </section>
+
+    <section id="gravar">
+      <h2>Dicas para gravar e fotografar</h2>
+      <ul class="lista">
+        <li><b>Grave sem legenda</b> no app da câmera ou do Instagram. Se o vídeo já tiver legenda gravada, o Estúdio não coloca outra por cima.</li>
+        <li><b>Grave na vertical</b> para Reels. Para YouTube e aulas, grave na horizontal.</li>
+        <li><b>Fale perto do celular e num lugar silencioso.</b> A legenda acerta mais e o corte de pausas fica mais preciso.</li>
         <li><b>Pode errar e repetir a frase.</b> Faça uma pausa, repita e depois peça: "tira o trecho em que eu repito [tal frase]".</li>
-        <li><b>Use luz de frente</b> (uma janela na sua frente, não atrás). A correção de cor ajuda, mas não faz milagre.</li>
-        <li><b>Vídeos de até 90 segundos</b> editam mais rápido. Para vídeos longos, grave em partes e peça para juntar.</li>
+        <li><b>Use luz de frente</b> (uma janela na sua frente, não atrás), em vídeos e fotos.</li>
+        <li><b>Em lives e palestras, mantenha o rosto visível.</b> O recorte vertical segue o maior rosto do quadro.</li>
+        <li><b>Para tirar o fundo de uma foto,</b> prefira um fundo que contraste com você ou com o prato.</li>
       </ul>
     </section>
 
     <section id="faq">
       <h2>Perguntas frequentes e limites</h2>
-      <details><summary>Dá para desfocar o fundo atrás de mim, como no modo retrato?</summary><div><p>Não. Para isso o editor precisaria recortar você da imagem com inteligência artificial, e ele não faz isso. Como alternativa, peça uma vinheta (bordas escurecidas), um estilo de cor, ou grave com fundo verde e peça para trocar o fundo.</p></div></details>
-      <details><summary>Posso colocar uma música famosa ou que está em alta?</summary><div><p>Não dentro do vídeo. Música famosa no arquivo pode fazer o Instagram silenciar ou bloquear o Reel. Para isso, adicione a música pelo próprio Instagram na hora de postar. As músicas da biblioteca NutriAcademy são de domínio público (licença CC0) e podem ser usadas à vontade, inclusive em anúncios.</p></div></details>
-      <details><summary>Quanto tempo demora para o vídeo ficar pronto?</summary><div><p>Depende do computador e dos efeitos. No Mac de teste, um Reel de 1 minuto com legenda e música levou de 3 a 5 minutos. Juntar clipes e estabilizar vídeo tremido deixam a edição mais lenta. Computadores mais novos são mais rápidos. Ajustes no mesmo vídeo saem mais rápido, porque a transcrição fica salva.</p></div></details>
+      <details><summary>Dá para desfocar o fundo atrás de mim, como no modo retrato?</summary><div><p>Em fotos, sim: peça "desfoca o fundo dessa foto". Em vídeos, ainda não. No vídeo, peça uma vinheta (bordas escurecidas), um estilo de cor, ou grave com fundo verde e peça para trocar o fundo.</p></div></details>
+      <details><summary>O Estúdio cria imagens do zero, como a foto de um prato?</summary><div><p>Não. Ele edita os vídeos e as fotos que você fornece.</p></div></details>
+      <details><summary>Posso editar fotos de pacientes?</summary><div><p>Pode, mas publicar foto de paciente identificável, de avaliação corporal ou de antes e depois exige autorização por escrito do paciente. O CFN também restringe o uso de antes e depois. O Claude vai lembrar você disso.</p></div></details>
+      <details><summary>Posso colocar uma música famosa ou que está em alta?</summary><div><p>Não dentro do vídeo. Música famosa no arquivo pode fazer o Instagram silenciar ou bloquear o Reel. Adicione a música pelo próprio Instagram na hora de postar. As músicas da biblioteca NutriAcademy são de domínio público (licença CC0) e podem ser usadas à vontade, inclusive em anúncios.</p></div></details>
+      <details><summary>Quanto tempo demora?</summary><div><p>Depende do computador e do pedido. No Mac de teste: um Reel de 1 minuto com legenda e música levou de 3 a 5 minutos; transcrever um vídeo longo leva de um quarto à metade da duração dele (43 minutos de palestra levaram 17); tirar o fundo de uma foto leva de 5 a 30 segundos. Estabilizar vídeo tremido deixa a edição mais lenta. Ajustes no mesmo vídeo saem mais rápido, porque a transcrição fica salva.</p></div></details>
+      <details><summary>Na minha palestra o recorte mostrou alguém da plateia.</summary><div><p>Acontece em gravações com várias câmeras: o recorte segue o maior rosto do quadro. Peça outro trecho ou peça para mostrar o quadro inteiro com fundo desfocado.</p></div></details>
       <details><summary>Funciona no celular ou no site do Claude?</summary><div><p>Não. Só no app do Claude no computador, na aba Code.</p></div></details>
-      <details><summary>A legenda errou uma palavra. E agora?</summary><div><p>Peça a correção (veja <a href="#pedidos">Corrigir palavra errada na legenda</a>). Nomes de marca e termos técnicos são os que mais erram. Peça para o Claude guardar a correção e ela vale para todos os próximos vídeos.</p></div></details>
-      <details><summary>O meu vídeo original é alterado?</summary><div><p>Não. O editor sempre cria um arquivo novo, com <code>_reel</code> no nome.</p></div></details>
-      <details><summary>O fundo verde não sumiu direito.</summary><div><p>A troca de fundo só funciona bem com fundo verde (ou azul) liso, sem dobras e bem iluminado.</p></div></details>
+      <details><summary>A legenda errou uma palavra. E agora?</summary><div><p>Peça a correção (veja <a href="#video">Corrigir palavra errada na legenda</a>). Nomes de marca e termos técnicos são os que mais erram. Peça para o Claude guardar a correção e ela vale para os próximos vídeos.</p></div></details>
+      <details><summary>O meu arquivo original é alterado?</summary><div><p>Não. O Estúdio sempre cria arquivos novos: <code>_reel</code> no nome dos vídeos e a pasta <b>editadas</b> para as fotos.</p></div></details>
+      <details><summary>O fundo verde não sumiu direito.</summary><div><p>A troca de fundo verde no vídeo só funciona bem com fundo verde (ou azul) liso, sem dobras e bem iluminado.</p></div></details>
       <details><summary>A estabilização e a redução de ruído resolvem tudo?</summary><div><p>Não. A estabilização melhora tremidos leves. A redução de ruído limpa chiado e ar-condicionado, mas obra, trânsito e música alta continuam aparecendo.</p></div></details>
-      <details><summary>Quanto espaço o editor ocupa?</summary><div><p>Cerca de 2 GB, numa pasta oculta chamada <code>.editor-reels</code> dentro da sua pasta de usuário. As músicas são baixadas aos poucos, só quando você pede.</p></div></details>
+      <details><summary>Quanto espaço o Estúdio ocupa?</summary><div><p>Cerca de 3 GB, numa pasta oculta chamada <code>.editor-reels</code> dentro da sua pasta de usuário. As músicas e o modelo de remoção de fundo são baixados só quando você usa.</p></div></details>
       <details><summary>Deu um erro que eu não entendi.</summary><div><p>Peça ao Claude: "explica o erro em português simples e tenta resolver". Se não resolver, mande um print da conversa para a equipe NutriAcademy.</p></div></details>
     </section>
   </article>
@@ -360,11 +515,19 @@
 <footer>
   <div class="inner">
     <img src="logo-nutriacademy.png" alt="NutriAcademy">
-    <span>Músicas e licenças: <a href="https://github.com/NutriAcademy/editordevideosclaude/tree/main/musicas" target="_blank" rel="noopener">biblioteca NutriAcademy (CC0)</a> · <a href="https://code.claude.com/docs/en/skills" target="_blank" rel="noopener">Documentação do Claude Code</a></span>
+    <span>Músicas e licenças: <a href="https://github.com/NutriAcademy/estudionutriacademy/tree/main/musicas" target="_blank" rel="noopener">biblioteca NutriAcademy (CC0)</a> · <a href="https://code.claude.com/docs/en/skills" target="_blank" rel="noopener">Documentação do Claude Code</a></span>
   </div>
 </footer>
 
 <script>
+  // Tabelas no celular: cada linha vira um cartão com o nome da coluna
+  document.querySelectorAll('.tabela table').forEach(function (t) {
+    var cab = Array.prototype.map.call(t.rows[0].cells, function (c) { return c.textContent; });
+    Array.prototype.slice.call(t.rows, 1).forEach(function (r) {
+      Array.prototype.forEach.call(r.cells, function (c, i) { c.setAttribute('data-rotulo', cab[i]); });
+    });
+  });
+
   // Botões "Copiar"
   document.querySelectorAll('.copiar button').forEach(function (btn) {
     btn.addEventListener('click', function () {

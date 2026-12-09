@@ -1,6 +1,9 @@
-# Editor de Vídeos Claude — NutriAcademy
+# Estúdio NutriAcademy
 
-Arquivos de apoio da Skill **Editor de Reels** da NutriAcademy para a aba Code do Claude.
+Arquivos de apoio da Skill **Estúdio NutriAcademy** para a aba Code do Claude: edição de vídeos e fotos para nutricionistas.
+
+- **Guia e download da Skill:** https://nutriacademy.github.io/estudionutriacademy/
+- **Pacote da Skill:** [`estudio-nutriacademy.zip`](estudio-nutriacademy.zip)
 
 ## Biblioteca de músicas (`musicas/`)
 
