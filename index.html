@@ -191,7 +191,7 @@
   .tabela table { width: 100%; border-collapse: collapse; font-size: 15px; }
   .tabela th { text-align: left; background: var(--preto); color: var(--dourado); font-weight: 600; padding: 10px 14px; }
   .tabela td { padding: 10px 14px; border-top: 1px solid var(--linha); vertical-align: top; }
-  .tabela td:first-child { font-weight: 600; white-space: nowrap; }
+  .tabela td:first-child { font-weight: 600; min-width: 120px; width: 28%; }
   .novidades { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; margin: 28px 0 0; padding: 0; list-style: none; }
   .novidades li { border: 1px solid #4a4536; border-radius: 12px; padding: 12px 14px; font-size: 14px; color: #e9e6dc; }
   .novidades b { display: block; color: var(--dourado); font-size: 15px; margin-bottom: 2px; }
@@ -207,6 +207,13 @@
     .tabela td:last-child { padding-bottom: 12px; }
     .tabela td[data-rotulo]:not(:first-child)::before { content: attr(data-rotulo) ": "; font-weight: 600; color: var(--texto-2); }
   }
+  .conversa { display: grid; gap: 10px; margin: 8px 0 18px; }
+  .msg { border-radius: 14px; padding: 12px 16px; max-width: 88%; font-size: 15.5px; }
+  .msg b { display: block; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; margin-bottom: 2px; }
+  .msg.voce { justify-self: end; background: var(--preto); color: var(--branco); border-bottom-right-radius: 4px; }
+  .msg.voce b { color: var(--dourado); }
+  .msg.claude { justify-self: start; background: var(--cartao); border: 1px solid var(--linha); border-bottom-left-radius: 4px; }
+  .msg.claude b { color: var(--dourado-escuro); }
 </style>
 </head>
 <body>
@@ -249,15 +256,25 @@
       <li><a href="#passo1">1. Abrir a aba Code</a></li>
       <li><a href="#passo2">2. Instalar a Skill</a></li>
       <li><a href="#passo3">3. A primeira conversa</a></li>
+      <li><a href="#arquivos">Como enviar arquivos</a></li>
+      <li><a href="#permissoes">Pedidos de permissão</a></li>
+      <li><a href="#exemplo">Exemplo de conversa</a></li>
+      <li><a href="#primeiro">Meu primeiro Reel</a></li>
       <li><a href="#faz">O que o Estúdio faz</a></li>
       <li><a href="#video">Vídeo curto</a></li>
+      <li><a href="#ajustes">Ajustes finos</a></li>
       <li><a href="#formatos">Formatos de vídeo</a></li>
       <li><a href="#longo">Live e aula em Reels</a></li>
       <li><a href="#capa">Capa do Reels</a></li>
       <li><a href="#fotos">Fotos</a></li>
       <li><a href="#marca">Kit da marca</a></li>
+      <li><a href="#depois">Depois de pronto</a></li>
+      <li><a href="#espera">Quanto tempo esperar</a></li>
+      <li><a href="#problemas">Problemas comuns</a></li>
       <li><a href="#gravar">Dicas para gravar</a></li>
+      <li><a href="#glossario">Glossário</a></li>
       <li><a href="#faq">Perguntas frequentes</a></li>
+      <li><a href="#cola">Cola rápida</a></li>
     </ol>
   </nav>
 
@@ -343,6 +360,80 @@
       <p>Pode dizer a cor com palavras: o Claude converte para o código. O vídeo pronto fica ao lado do original, com <code>_reel</code> no fim do nome. Das próximas vezes, o Claude vai direto para a edição.</p>
     </section>
 
+    <section id="arquivos">
+      <h2>Como enviar um vídeo ou uma foto para o Claude</h2>
+      <p>O Claude precisa saber qual arquivo você quer editar. Você tem dois jeitos de mostrar:</p>
+      <ol class="passos">
+        <li><b>Arrastar o arquivo para a conversa.</b> Abra a pasta onde ele está, clique no arquivo, segure o botão do mouse (ou do trackpad) e solte em cima da caixa de mensagem do Claude.</li>
+        <li><b>Dizer onde ele está.</b> Escreva, por exemplo: "o vídeo está em Downloads e se chama live-junho". O Claude procura sozinho.</li>
+      </ol>
+
+      <h3>Onde ficam os seus arquivos</h3>
+      <div class="tabela"><table>
+        <tr><th>Computador</th><th>Como abrir as pastas</th><th>Onde costumam estar os arquivos</th></tr>
+        <tr><td>Mac</td><td>Clique no ícone do <b>Finder</b> (o rostinho azul e branco no Dock, embaixo da tela)</td><td>Na lateral do Finder: <b>Downloads</b>, <b>Mesa</b> (Área de Trabalho) e <b>Documentos</b></td></tr>
+        <tr><td>Windows</td><td>Abra o <b>Explorador de Arquivos</b> (o ícone de pasta amarela na barra de tarefas) ou aperte a tecla do Windows + E</td><td>Na lateral: <b>Downloads</b>, <b>Área de Trabalho</b>, <b>Documentos</b> e <b>Vídeos</b></td></tr>
+      </table></div>
+
+      <h3>O vídeo ou a foto ainda está no celular</h3>
+      <p>Antes de editar, passe o arquivo para o computador:</p>
+      <div class="tabela"><table>
+        <tr><th>De onde para onde</th><th>Jeito mais fácil</th></tr>
+        <tr><td>iPhone para Mac</td><td><b>AirDrop:</b> no iPhone, abra o vídeo, toque em Compartilhar, depois em AirDrop e escolha o seu Mac. O arquivo chega na pasta Downloads do Mac.</td></tr>
+        <tr><td>iPhone para Windows</td><td><b>Cabo:</b> ligue o iPhone no computador, toque em "Confiar" no iPhone e abra o app <b>Fotos</b> do Windows, em Importar.</td></tr>
+        <tr><td>Android para Windows ou Mac</td><td><b>Cabo:</b> ligue o celular e escolha "Transferência de arquivos" no aviso que aparece no celular. Os vídeos ficam na pasta DCIM.</td></tr>
+        <tr><td>Qualquer celular</td><td><b>Google Drive</b> ou <b>WhatsApp Web</b> mandando para você mesma. No WhatsApp, envie como <b>documento</b> para não perder qualidade.</td></tr>
+      </table></div>
+      <div class="dica"><b>Dica:</b> fotos do iPhone podem chegar com a terminação <b>.HEIC</b>. Pode mandar assim mesmo: o Estúdio aceita.</div>
+    </section>
+
+    <section id="permissoes">
+      <h2>Os pedidos de permissão</h2>
+      <p>Na aba Code, o Claude pede sua autorização antes de mexer no computador. É uma proteção: nada acontece sem você aceitar.</p>
+      <div class="tabela"><table>
+        <tr><th>O que aparece</th><th>O que significa</th><th>O que fazer</th></tr>
+        <tr><td>Pedido para rodar um comando ou instalar algo</td><td>O Claude vai instalar o editor, baixar uma música ou editar o vídeo</td><td>Pode permitir</td></tr>
+        <tr><td>Pedido para ler ou criar arquivos numa pasta</td><td>Ele vai abrir o seu vídeo ou salvar o vídeo pronto</td><td>Pode permitir</td></tr>
+        <tr><td>Janela do Mac: "Claude quer acessar arquivos na pasta Downloads" (ou Mesa, Documentos)</td><td>O Mac pergunta se o app pode abrir essa pasta</td><td>Clique em <b>Permitir</b></td></tr>
+        <tr><td>Janela pedindo senha do computador, instalar ferramentas ou Python</td><td>Só na primeira vez, para preparar o editor</td><td>Pode aceitar; a senha é digitada por você, na janela do sistema</td></tr>
+      </table></div>
+      <p><b>O Estúdio só lê os seus arquivos, cria arquivos novos e baixa programas e músicas.</b> Ele não apaga os seus vídeos e fotos originais.</p>
+      <p><b>O Estúdio nunca pede:</b> número de cartão, dados bancários, senha do Instagram ou senha de e-mail. Se aparecer algo assim, ou um pedido para apagar arquivos que você não pediu, clique em negar e escreva: <i>"Não entendi esse pedido. Me explica com palavras simples o que você quer fazer."</i></p>
+      <p>A única vez em que o Claude apaga algo é na atualização da versão anterior: ele remove a Skill antiga, e só porque você pediu.</p>
+    </section>
+
+    <section id="exemplo">
+      <h2>Exemplo de uma conversa do começo ao fim</h2>
+      <p>É assim que costuma ser. As palavras do Claude podem variar um pouco.</p>
+      <div class="conversa">
+        <div class="msg voce"><b>Você</b>(arrasta o vídeo) Edita esse vídeo para o Reels.</div>
+        <div class="msg claude"><b>Claude</b>Claro! Antes, algumas perguntas: quer música de fundo (calma, animada, inspiradora ou corporativa)? Quer zoom de ênfase? Quer um título no começo e uma chamada no final? E quer a capa do Reels?</div>
+        <div class="msg voce"><b>Você</b>Música calma, com zoom. Título "3 erros no café da manhã", chamada "Comente EU QUERO" e capa com o mesmo título.</div>
+        <div class="msg claude"><b>Claude</b>Editando… um vídeo de 1 minuto leva alguns minutos. (Pode aparecer um pedido de permissão: aceite.)</div>
+        <div class="msg claude"><b>Claude</b>Pronto! Cortei 9 segundos de pausas, coloquei a legenda, a música "Pond", o título, a chamada e a capa. Abri o vídeo para você assistir. Quer algum ajuste?</div>
+        <div class="msg voce"><b>Você</b>A música está alta e a legenda ficou pequena.</div>
+        <div class="msg claude"><b>Claude</b>Abaixei a música e aumentei a legenda. Está pronto em Mesa/Estúdio/meu-video_reel.mp4, com a capa ao lado.</div>
+      </div>
+      <p>Repare: você não precisa saber nenhum termo técnico. Diga o que quer como diria para uma pessoa, e peça ajustes até ficar do seu jeito.</p>
+    </section>
+
+    <section id="primeiro">
+      <h2>Lista: meu primeiro Reel</h2>
+      <p>Siga na ordem e toque em cada item para marcar.</p>
+      <ul class="checklist">
+        <li>Gravei um vídeo curto (de 30 s a 1 min), na vertical e sem legenda.</li>
+        <li>Passei o vídeo para a pasta <b>Estúdio</b> no computador.</li>
+        <li>Abri o app do Claude, fui na aba <b>Code</b> e comecei uma conversa nova.</li>
+        <li>Arrastei o vídeo e escrevi "Edita esse vídeo para o Reels".</li>
+        <li>Respondi as perguntas do kit da marca (só na primeira vez).</li>
+        <li>Esperei a edição sem fechar o app.</li>
+        <li>Assisti ao vídeo pronto e pedi os ajustes que quis.</li>
+        <li>Passei o vídeo e a capa para o celular.</li>
+        <li>Postei no Instagram e escolhi a capa.</li>
+      </ul>
+    </section>
+
+
     <section id="faz">
       <h2>O que o Estúdio faz</h2>
       <p>Tudo é pedido em português, na conversa. As áreas abaixo podem ser combinadas num mesmo pedido.</p>
@@ -400,6 +491,69 @@
         <li>"Quais efeitos você consegue colocar?"</li>
       </ul>
     </section>
+
+    <section id="ajustes">
+      <h2>Pedidos prontos: ajustes finos</h2>
+      <p>Depois de ver o vídeo, peça ajustes na mesma conversa. Os ajustes saem mais rápido que a primeira edição, porque a transcrição fica salva.</p>
+
+      <h3>Legenda</h3>
+      <div class="copiar"><p>Deixa a legenda maior e um pouco mais para cima.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>A legenda está grande demais. Diminui e coloca só 2 palavras por vez.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>Usa a cor [verde-limão] para a palavra em destaque na legenda, só neste vídeo.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>Deixa a legenda em letras minúsculas, sem tudo maiúsculo.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>Faz esse vídeo sem legenda.</p><button type="button">Copiar</button></div>
+
+      <h3>Ritmo dos cortes</h3>
+      <div class="copiar"><p>Ficou acelerado demais. Deixa mais pausas entre as frases.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>Ainda sobrou silêncio. Corta mais as pausas.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>Não corta nada, deixa o vídeo inteiro como gravei.</p><button type="button">Copiar</button></div>
+
+      <h3>Música</h3>
+      <div class="copiar"><p>Usa esta música de fundo (arraste o arquivo .mp3 junto).</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>A música está alta demais. Abaixa bem.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>Aumenta um pouco o volume da música.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>Tira a música desse vídeo.</p><button type="button">Copiar</button></div>
+      <p>Use só música sua ou com licença livre. Música famosa deve entrar pelo Instagram na hora de postar (veja as perguntas frequentes).</p>
+
+      <h3>Começo e fim</h3>
+      <div class="copiar"><p>Começa o vídeo saindo de uma tela preta e termina escurecendo até o preto.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>Termina o vídeo clareando até uma tela branca.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>Deixa o título do começo na tela por mais tempo, uns 5 segundos.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>Deixa a chamada final aparecer nos últimos 5 segundos.</p><button type="button">Copiar</button></div>
+
+      <h3>Voz e volume</h3>
+      <div class="copiar"><p>Minha voz está baixa e o volume muda muito. Padroniza o volume da voz.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>Tira o barulho do ar-condicionado e deixa minha voz mais clara.</p><button type="button">Copiar</button></div>
+
+      <h3>Logo e zoom</h3>
+      <div class="copiar"><p>Deixa o logo um pouco maior.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>O logo está grande. Diminui.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>Faz esse vídeo sem o logo.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>Deixa o zoom de ênfase mais forte.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>O zoom está forte demais. Deixa mais suave.</p><button type="button">Copiar</button></div>
+
+      <h3>Cor</h3>
+      <p>Estilos de cor que você pode pedir:</p>
+      <div class="tabela"><table>
+        <tr><th>Estilo</th><th>Como fica</th></tr>
+        <tr><td>natural</td><td>Cor equilibrada, só um pouco mais bonita</td></tr>
+        <tr><td>vivo</td><td>Cores mais fortes e alegres</td></tr>
+        <tr><td>quente</td><td>Tons mais dourados, sensação de aconchego</td></tr>
+        <tr><td>frio</td><td>Tons mais azulados, ar limpo</td></tr>
+        <tr><td>cinema</td><td>Sombras azuladas e pele dourada, como em filme</td></tr>
+        <tr><td>nostalgia</td><td>Cores lavadas com textura de filme antigo</td></tr>
+        <tr><td>suspense</td><td>Mais escuro, frio e com pouca cor</td></tr>
+        <tr><td>preto e branco</td><td>Sem cores</td></tr>
+        <tr><td>drama</td><td>Preto e branco com muito contraste e bordas escuras</td></tr>
+        <tr><td>sépia</td><td>Tons de foto antiga, amarronzados</td></tr>
+      </table></div>
+      <div class="copiar"><p>Aplica o estilo cinema nesse vídeo.</p><button type="button">Copiar</button></div>
+
+      <h3>Legenda pelo roteiro (para quem grava lendo)</h3>
+      <p>Se você gravou lendo um texto, pode mandar o texto: a legenda sai exatamente com as suas palavras. Funciona com um vídeo por vez.</p>
+      <div class="copiar"><p>Gravei lendo este roteiro. Usa o texto dele na legenda: [cole aqui o texto que você leu]</p><button type="button">Copiar</button></div>
+    </section>
+
 
     <section id="formatos">
       <h2>Pedidos prontos: formatos de vídeo</h2>
@@ -480,6 +634,83 @@
       <div class="copiar"><p>Apaga o meu kit da marca e vamos configurar de novo.</p><button type="button">Copiar</button></div>
     </section>
 
+    <section id="depois">
+      <h2>Depois de pronto: do computador para o Instagram</h2>
+
+      <h3>Onde fica o arquivo</h3>
+      <div class="tabela"><table>
+        <tr><th>O que você editou</th><th>Onde aparece</th><th>Exemplo</th></tr>
+        <tr><td>Vídeo</td><td>Na mesma pasta do original, com <code>_reel</code> no fim do nome</td><td><code>live-junho_reel.mp4</code></td></tr>
+        <tr><td>Capa do Reels</td><td>Ao lado do vídeo, com <code>_capa</code> no nome</td><td><code>live-junho_reel_capa.jpg</code></td></tr>
+        <tr><td>Fotos</td><td>Numa pasta chamada <b>editadas</b>, ao lado das originais</td><td><code>editadas/foto1.jpg</code></td></tr>
+      </table></div>
+      <p>Não achou? Peça: <i>"Abre a pasta onde ficou o vídeo pronto."</i></p>
+
+      <h3>Como levar para o celular</h3>
+      <div class="tabela"><table>
+        <tr><th>Jeito</th><th>Como fazer</th></tr>
+        <tr><td>AirDrop (Mac e iPhone)</td><td>No Finder, clique com o botão direito no vídeo, escolha Compartilhar, depois AirDrop e o seu iPhone. Ele aparece no app Fotos.</td></tr>
+        <tr><td>WhatsApp Web</td><td>Abra web.whatsapp.com no computador, entre na conversa com você mesma e envie o vídeo como <b>documento</b>, para não perder qualidade. No celular, abra e salve.</td></tr>
+        <tr><td>Google Drive</td><td>Arraste o vídeo para o Drive no navegador. No celular, abra o app do Drive e escolha baixar.</td></tr>
+        <tr><td>Cabo</td><td>Ligue o celular no computador e copie o arquivo para a pasta do celular.</td></tr>
+      </table></div>
+
+      <h3>Como colocar a capa no Instagram</h3>
+      <ol class="passos">
+        <li>Passe a capa (o arquivo <code>_capa.jpg</code>) para o celular junto com o vídeo.</li>
+        <li>No Instagram, crie o Reel com o vídeo pronto.</li>
+        <li>Na tela final, antes de publicar, toque em <b>Editar capa</b>.</li>
+        <li>Escolha a opção de adicionar uma imagem do rolo da câmera e selecione a capa. O nome da opção pode mudar um pouco conforme a versão do app.</li>
+        <li>Se quiser música famosa, adicione agora, pelo Instagram, antes de publicar.</li>
+      </ol>
+    </section>
+
+    <section id="espera">
+      <h2>Quanto tempo esperar</h2>
+      <p>Demorar é normal: o seu computador está fazendo o trabalho de um editor de vídeo. Estes foram os tempos num Mac de teste. Computadores mais novos costumam ser mais rápidos.</p>
+      <div class="tabela"><table>
+        <tr><th>O que está acontecendo</th><th>Tempo aproximado</th></tr>
+        <tr><td>Instalação (só na primeira vez)</td><td>Cerca de 10 minutos</td></tr>
+        <tr><td>Reel de 1 minuto com legenda e música</td><td>3 a 5 minutos</td></tr>
+        <tr><td>Ajuste num vídeo já editado</td><td>Mais rápido que a primeira edição</td></tr>
+        <tr><td>Assistir uma live ou aula longa</td><td>Um quarto à metade da duração (43 min de palestra: 17 min)</td></tr>
+        <tr><td>Primeira remoção de fundo de foto</td><td>Download de cerca de 170 MB, uma vez só</td></tr>
+        <tr><td>Remover o fundo de uma foto</td><td>5 a 30 segundos</td></tr>
+        <tr><td>Estabilizar vídeo tremido</td><td>Bem mais lento que uma edição normal</td></tr>
+      </table></div>
+      <div class="dica"><b>Enquanto edita:</b> não feche o app do Claude, deixe o computador ligado na tomada e não deixe ele dormir. Se quiser saber como está indo, pergunte: <i>"Como está a edição?"</i></div>
+    </section>
+
+    <section id="problemas">
+      <h2>Problemas comuns e o que pedir ao Claude</h2>
+      <p>Para cada problema, copie a frase e envie na conversa. O Claude resolve ou explica o que fazer.</p>
+
+      <h3>A Skill não aparece na conversa</h3>
+      <p>Feche e abra o app do Claude, comece uma conversa nova na aba Code e envie:</p>
+      <div class="copiar"><p>Confere se a skill estudio-nutriacademy está instalada em ~/.claude/skills/estudio-nutriacademy. Se não estiver, instala de novo a partir do estudio-nutriacademy.zip da minha pasta Downloads.</p><button type="button">Copiar</button></div>
+
+      <h3>Apareceu "comando não encontrado" ou "command not found"</h3>
+      <div class="copiar"><p>Apareceu "comando não encontrado". Descobre o que está faltando no meu computador e instala para mim, explicando com palavras simples.</p><button type="button">Copiar</button></div>
+
+      <h3>A internet caiu durante a instalação</h3>
+      <div class="copiar"><p>A internet caiu durante a instalação do Estúdio. Roda o instalador de novo e confere se ficou tudo certo.</p><button type="button">Copiar</button></div>
+
+      <h3>O computador está sem espaço</h3>
+      <div class="copiar"><p>Meu computador está sem espaço. Me mostra quanto o Estúdio e os vídeos editados ocupam e o que posso apagar com segurança, sem apagar nada antes de eu confirmar.</p><button type="button">Copiar</button></div>
+
+      <h3>O vídeo é muito longo</h3>
+      <p>Para Reels, prefira vídeos de até 90 segundos. Para lives e aulas, use o pedido de vídeo longo:</p>
+      <div class="copiar"><p>Esse vídeo é longo. Escolhe os melhores trechos para Reels e me mostra antes de editar.</p><button type="button">Copiar</button></div>
+
+      <h3>O Claude perguntou algo que eu não entendi</h3>
+      <div class="copiar"><p>Não entendi sua pergunta. Me explica com palavras simples e me dá as opções para eu escolher.</p><button type="button">Copiar</button></div>
+
+      <h3>Deu um erro e eu não sei o que é</h3>
+      <div class="copiar"><p>Deu um erro. Explica em português simples o que aconteceu e tenta resolver.</p><button type="button">Copiar</button></div>
+      <p>Se nada resolver, mande um print da conversa para a equipe NutriAcademy.</p>
+    </section>
+
+
     <section id="gravar">
       <h2>Dicas para gravar e fotografar</h2>
       <ul class="lista">
@@ -492,6 +723,28 @@
         <li><b>Para tirar o fundo de uma foto,</b> prefira um fundo que contraste com você ou com o prato.</li>
       </ul>
     </section>
+
+    <section id="glossario">
+      <h2>Glossário: palavras que aparecem no guia</h2>
+      <div class="tabela"><table>
+        <tr><th>Palavra</th><th>O que quer dizer</th></tr>
+        <tr><td>Aba Code</td><td>A parte do app do Claude no computador em que ele trabalha direto nos seus arquivos. Fica no alto do app, ao lado de Chat.</td></tr>
+        <tr><td>Skill</td><td>Um pacote de instruções que ensina o Claude a fazer uma tarefa. O Estúdio NutriAcademy é uma Skill.</td></tr>
+        <tr><td>Pasta</td><td>Um lugar do computador onde ficam guardados arquivos, como Downloads ou Área de Trabalho.</td></tr>
+        <tr><td>Arrastar um arquivo</td><td>Clicar no arquivo, segurar o botão e soltar em outro lugar, como dentro da conversa do Claude.</td></tr>
+        <tr><td>Arquivo .zip</td><td>Um pacote que junta vários arquivos num só. O Claude abre o pacote para você na instalação.</td></tr>
+        <tr><td>Formato 9:16</td><td>Vídeo em pé, ocupando a tela inteira do celular. É o formato do Reels, Stories e TikTok.</td></tr>
+        <tr><td>Formato 4:5</td><td>Um pouco mais baixo que o 9:16. É o formato que ocupa mais espaço no feed do Instagram.</td></tr>
+        <tr><td>Formato 16:9</td><td>Vídeo deitado, como na TV e no YouTube.</td></tr>
+        <tr><td>Legenda gravada</td><td>Legenda que já faz parte da imagem do vídeo, porque foi colocada por outro app. Não dá para tirar depois.</td></tr>
+        <tr><td>Transcrição</td><td>Quando o Claude "escuta" o vídeo e escreve tudo o que foi falado. É assim que ele faz a legenda e acha os cortes.</td></tr>
+        <tr><td>Fundo verde</td><td>Um pano ou parede verde atrás de você, que o editor troca por outra imagem.</td></tr>
+        <tr><td>Prévia</td><td>Uma imagem com quadros do vídeo pronto, que o Claude confere antes de entregar.</td></tr>
+        <tr><td>Kit da marca</td><td>Suas cores, logo, fonte, nome e @, guardados para entrar sozinhos em tudo que você editar.</td></tr>
+        <tr><td>Permissão</td><td>Um aviso em que o app pergunta se pode fazer algo no computador. Nada acontece sem você aceitar.</td></tr>
+      </table></div>
+    </section>
+
 
     <section id="faq">
       <h2>Perguntas frequentes e limites</h2>
@@ -506,9 +759,28 @@
       <details><summary>O meu arquivo original é alterado?</summary><div><p>Não. O Estúdio sempre cria arquivos novos: <code>_reel</code> no nome dos vídeos e a pasta <b>editadas</b> para as fotos.</p></div></details>
       <details><summary>O fundo verde não sumiu direito.</summary><div><p>A troca de fundo verde no vídeo só funciona bem com fundo verde (ou azul) liso, sem dobras e bem iluminado.</p></div></details>
       <details><summary>A estabilização e a redução de ruído resolvem tudo?</summary><div><p>Não. A estabilização melhora tremidos leves. A redução de ruído limpa chiado e ar-condicionado, mas obra, trânsito e música alta continuam aparecendo.</p></div></details>
-      <details><summary>Quanto espaço o Estúdio ocupa?</summary><div><p>Cerca de 3 GB, numa pasta oculta chamada <code>.editor-reels</code> dentro da sua pasta de usuário. As músicas e o modelo de remoção de fundo são baixados só quando você usa.</p></div></details>
+      <details><summary>Quanto espaço o Estúdio ocupa?</summary><div><p>Cerca de 1,5 a 2 GB. A maior parte fica numa pasta oculta chamada <code>.editor-reels</code>, dentro da sua pasta de usuário; o resto são os modelos de transcrição e de remoção de fundo. As músicas e o modelo de remoção de fundo são baixados só quando você usa. Para a instalação, deixe uns 3 GB livres.</p></div></details>
       <details><summary>Deu um erro que eu não entendi.</summary><div><p>Peça ao Claude: "explica o erro em português simples e tenta resolver". Se não resolver, mande um print da conversa para a equipe NutriAcademy.</p></div></details>
     </section>
+
+    <section id="cola">
+      <h2>Cola rápida: os 10 pedidos mais usados</h2>
+      <p>Guarde esta lista. Ela resolve a maior parte do dia a dia.</p>
+      <ol class="passos">
+        <li>"Edita esse vídeo para o Reels com legenda, música calma, zoom de ênfase e capa com o título [título]."</li>
+        <li>"Troca a música por outra do mesmo clima."</li>
+        <li>"Na legenda saiu [errado], o certo é [certo]. Corrige e guarda para os próximos vídeos."</li>
+        <li>"Deixa a legenda maior e um pouco mais para cima."</li>
+        <li>"Ficou acelerado. Deixa mais pausas entre as frases."</li>
+        <li>"Coloca o título [título] no começo e a chamada [Comente EU QUERO] no final."</li>
+        <li>"Essa é a gravação da minha live. Escolhe os melhores trechos para Reels e me mostra antes de editar."</li>
+        <li>"Faz uma versão desse vídeo para o feed do Instagram, no formato 4:5."</li>
+        <li>"Deixa essa foto no formato do feed, com a cor corrigida e meu @ no canto."</li>
+        <li>"Tira o fundo dessa foto e coloca a cor da minha marca."</li>
+      </ol>
+      <div class="dica"><b>Lembre:</b> você pode misturar pedidos numa mensagem só e pedir ajustes quantas vezes quiser.</div>
+    </section>
+
   </article>
 </div>
 
