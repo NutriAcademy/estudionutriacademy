@@ -81,7 +81,12 @@
     max-width: 1120px; margin: 0 auto; padding: 40px 16px 80px;
     display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 48px;
   }
-  .indice { position: sticky; top: 96px; align-self: start; font-size: 14px; }
+  .indice { position: sticky; top: 96px; align-self: start; font-size: 14px;
+    max-height: calc(100vh - 112px); overflow-y: auto; overscroll-behavior: contain; padding-right: 6px;
+    scrollbar-width: thin; scrollbar-color: var(--dourado) transparent; }
+  .indice::-webkit-scrollbar { width: 6px; }
+  .indice::-webkit-scrollbar-thumb { background: var(--dourado); border-radius: 6px; }
+  .indice::-webkit-scrollbar-track { background: transparent; }
   .indice strong { display: block; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--texto-2); margin-bottom: 10px; }
   .indice ol { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--linha); }
   .indice a { display: block; padding: 6px 0 6px 14px; margin-left: -2px; color: var(--texto-2); text-decoration: none; border-left: 2px solid transparent; }
@@ -174,7 +179,7 @@
 
   @media (max-width: 860px) {
     .conteudo { grid-template-columns: 1fr; gap: 24px; padding-top: 24px; }
-    .indice { position: static; background: var(--cartao); border: 1px solid var(--linha); border-radius: 12px; padding: 14px 16px; }
+    .indice { position: static; max-height: none; overflow: visible; background: var(--cartao); border: 1px solid var(--linha); border-radius: 12px; padding: 14px 16px; }
     .indice ol { border-left: 0; columns: 2; column-gap: 16px; }
     .indice a { padding-left: 0; border-left: 0; }
     .topo img { height: 24px; }
@@ -835,6 +840,14 @@
         if (e.isIntersecting && links[e.target.id]) {
           Object.values(links).forEach(function (a) { a.classList.remove('ativo'); });
           links[e.target.id].classList.add('ativo');
+          // Mantém o item ativo visível dentro do menu, sem mexer na rolagem da página
+          var menu = document.querySelector('.indice'), item = links[e.target.id];
+          if (menu.scrollHeight > menu.clientHeight) {
+            var topo = item.getBoundingClientRect().top - menu.getBoundingClientRect().top + menu.scrollTop, fim = topo + item.offsetHeight;
+            if (topo < menu.scrollTop + 40 || fim > menu.scrollTop + menu.clientHeight - 40) {
+              menu.scrollTo({ top: topo - menu.clientHeight / 2, behavior: 'smooth' });
+            }
+          }
         }
       });
     }, { rootMargin: '-40% 0px -55% 0px' });
