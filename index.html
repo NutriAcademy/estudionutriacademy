@@ -252,7 +252,7 @@
   .msg.voce b { color: var(--claro); }
   footer { background: var(--faixa); color: #d6eeee; }
   footer a { color: var(--branco); }
-  @media (max-width: 600px) { .tabela td:first-child { background: var(--preto); color: var(--branco); } }
+  @media (max-width: 600px) { .tabela td:first-child { background: var(--preto); color: var(--branco); width: 100%; min-width: 0; } }
 </style>
 </head>
 <body>
@@ -276,13 +276,15 @@
       </a>
       <a class="btn btn-sec" href="#antes">Ver o passo a passo</a>
     </div>
-    <p class="nota-capa">Arquivo estudio-nutriacademy.zip · cerca de 330 KB</p>
+    <p class="nota-capa">Arquivo estudio-nutriacademy.zip · cerca de 6,8 MB</p>
     <ul class="novidades">
       <li><b>Fotos</b>Formatos do Instagram, cor e fundo com IA</li>
       <li><b>Kit da marca</b>Suas cores, logo, fonte e @ em tudo</li>
       <li><b>Live em Reels</b>Uma aula longa vira vários Reels</li>
       <li><b>Capa do Reels</b>Melhor quadro e título fora do rosto</li>
       <li><b>Formatos</b>Reels, feed, quadrado e YouTube</li>
+      <li><b>Efeitos de criador</b>Legenda pulando, emojis, sons e mais</li>
+      <li><b>IA no vídeo</b>Fundo desfocado, cenário e faíscas</li>
     </ul>
   </div>
 </section>
@@ -302,6 +304,8 @@
       <li><a href="#faz">O que o Estúdio faz</a></li>
       <li><a href="#video">Vídeo curto</a></li>
       <li><a href="#ajustes">Ajustes finos</a></li>
+      <li><a href="#criador">Efeitos de criador</a></li>
+      <li><a href="#ia">Efeitos com IA</a></li>
       <li><a href="#formatos">Formatos de vídeo</a></li>
       <li><a href="#longo">Live e aula em Reels</a></li>
       <li><a href="#capa">Capa do Reels</a></li>
@@ -329,7 +333,7 @@
         <li><b>Plano pago do Claude</b> (Pro ou superior), o mesmo que você já usa para páginas de vendas.</li>
         <li><b>App do Claude instalado no computador</b> (Mac ou Windows). O Estúdio não funciona no celular nem no site claude.ai.</li>
         <li><b>O arquivo <code>estudio-nutriacademy.zip</code></b>, baixado pelo botão desta página. Deixe-o na pasta Downloads.</li>
-        <li><b>Internet e uns 3 GB livres</b> no computador. A instalação baixa cerca de 1 GB na primeira vez.</li>
+        <li><b>Internet e uns 3 GB livres</b> no computador. A instalação baixa cerca de 1,3 GB na primeira vez.</li>
       </ul>
       <div class="dica"><b>Dica:</b> crie uma pasta chamada <b>Estúdio</b> na sua Área de Trabalho e guarde nela os vídeos e fotos que quer editar. Os arquivos prontos aparecem ao lado dos originais.</div>
     </section>
@@ -369,7 +373,7 @@
       <p>Na primeira vez, o Claude prepara o Estúdio no seu computador e monta o seu kit da marca. Isso só acontece uma vez.</p>
       <ol class="passos">
         <li>Na conversa nova, arraste um vídeo curto (de 30 s a 1 min) e escreva: <b>"Edita esse vídeo para o Reels."</b></li>
-        <li>O Claude avisa que vai preparar o editor. Aceite as permissões. Ele instala os programas de vídeo, de transcrição da fala e de fotos (cerca de 1 GB de download).</li>
+        <li>O Claude avisa que vai preparar o editor. Aceite as permissões. Ele instala os programas de vídeo, de transcrição da fala, de fotos e de efeitos com IA (cerca de 1,3 GB de download).</li>
         <li>Se o computador pedir algo antes:
           <ul class="lista">
             <li><b>Mac:</b> pode abrir uma janela pedindo para instalar "ferramentas de linha de comando". Clique em <b>Instalar</b> e espere terminar.</li>
@@ -479,6 +483,8 @@
         <tr><td>Capa do Reels</td><td>Escolhe o quadro com rosto nítido e olhos abertos, coloca o título fora do rosto e mostra como a capa fica no grid do perfil</td></tr>
         <tr><td>Fotos</td><td>Formatos do Instagram mantendo o rosto no enquadramento, correção de cor, estilos, remoção, troca ou desfoque de fundo com IA, texto em faixa com a cor da marca, logo e @, várias fotos de uma vez. Aceita foto do iPhone (HEIC)</td></tr>
         <tr><td>Kit da marca</td><td>Aplica sozinho seu nome, registro, @, cores, logo, fonte e estilo de cor em vídeos, capas e fotos</td></tr>
+        <tr><td>Efeitos de criador</td><td>Legenda pulando e 6 estilos, emojis automáticos, efeitos sonoros, zoom forte nas palavras, aceleração, luz no ritmo da música, clarão, congelar imagem, setas e contadores, imagens de apoio, tela dividida, clone</td></tr>
+        <tr><td>Efeitos com IA</td><td>Fundo desfocado ou trocado sem tela verde, texto atrás de você, emoji que segue o rosto, rosto borrado, faíscas saindo do dedo, foto virando vídeo 3D</td></tr>
         <tr><td>Efeitos de vídeo</td><td>Transições entre clipes (dissolver, fade, varredura, deslizar, zoom, glitch), estilos de cor, troca de fundo verde, desfoque de área, câmera lenta, time-lapse, estabilização, granulado, vinheta</td></tr>
         <tr><td>Textos no vídeo</td><td>Título animado, apresentação com nome, chamada final, barra de progresso, palavras em destaque</td></tr>
         <tr><td>Som</td><td>Músicas da biblioteca NutriAcademy por clima (calma, animada, inspiradora, corporativa), redução de ruído, voz mais clara ou encorpada, eco</td></tr>
@@ -587,6 +593,122 @@
       <p>Se você gravou lendo um texto, pode mandar o texto: a legenda sai exatamente com as suas palavras. Funciona com um vídeo por vez.</p>
       <div class="copiar"><p>Gravei lendo este roteiro. Usa o texto dele na legenda: [cole aqui o texto que você leu]</p><button type="button">Copiar</button></div>
     </section>
+
+    <section id="criador">
+      <h2>Efeitos de criador</h2>
+      <p>São os efeitos que deixam o vídeo com cara de influencer. Todos são gratuitos, rodam no seu computador e não deixam a edição mais lenta. Pode pedir um de cada vez ou vários juntos.</p>
+
+      <h3>O pacote "influencer"</h3>
+      <p>Se você não sabe por onde começar, peça o pacote completo: legenda pulando, emojis, efeitos sonoros, zoom nas palavras importantes e música animada.</p>
+      <div class="copiar"><p>Edita no estilo de influencer: legenda pulando, emojis, efeitos sonoros e zoom nas palavras importantes, com música animada.</p><button type="button">Copiar</button></div>
+
+      <h3>Legenda "pulando" e estilos de legenda</h3>
+      <p><b>O que faz:</b> a palavra falada aparece numa caixinha com a cor da sua marca e dá um pulinho ao entrar. Existem 6 estilos prontos.</p>
+      <div class="tabela"><table>
+        <tr><th>Estilo</th><th>Como fica</th></tr>
+        <tr><td>criador</td><td>Palavra pulando numa caixinha colorida (o mais usado por influencers)</td></tr>
+        <tr><td>caixa</td><td>Frase inteira numa faixa escura translúcida, com a palavra falada colorida</td></tr>
+        <tr><td>minimalista</td><td>Letras finas, sem contorno, com a palavra falada mais forte</td></tr>
+        <tr><td>neon</td><td>Letras brilhando na cor da sua marca, como letreiro luminoso</td></tr>
+        <tr><td>karaokê</td><td>A cor da marca vai preenchendo cada palavra no ritmo da fala</td></tr>
+        <tr><td>clássico</td><td>O estilo padrão, com a palavra falada colorida</td></tr>
+      </table></div>
+      <div class="copiar"><p>Usa a legenda no estilo neon.</p><button type="button">Copiar</button></div>
+
+      <h3>Emojis automáticos</h3>
+      <p><b>O que faz:</b> quando você fala certas palavras, um emoji aparece acima da legenda. São cerca de 150 palavras de nutrição e rotina, como proteína 💪, água 💧, sono 😴, dinheiro 💰 e treino 🏋️.</p>
+      <div class="copiar"><p>Coloca emojis automáticos conforme eu falo.</p><button type="button">Copiar</button></div>
+
+      <h3>Efeitos sonoros</h3>
+      <p><b>O que faz:</b> coloca sons curtos nos momentos certos: "whoosh" no zoom, "pop" quando aparece um texto, "ding" no destaque, som de foto quando a imagem congela. Os sons são criados pelo próprio editor, sem direitos autorais de terceiros.</p>
+      <div class="copiar"><p>Coloca efeitos sonoros nos zooms e nos textos.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>Os efeitos sonoros estão altos. Deixa mais baixos.</p><button type="button">Copiar</button></div>
+
+      <h3>Zoom "punch" nas palavras importantes</h3>
+      <p><b>O que faz:</b> dá um zoom rápido com uma tremidinha exatamente na palavra importante. É mais forte que o zoom de ênfase comum. Você pode escolher as palavras.</p>
+      <div class="copiar"><p>Dá um zoom forte quando eu falar "[proteína]" e "[resultado]".</p><button type="button">Copiar</button></div>
+
+      <h3>Acelerar e desacelerar (speed ramp)</h3>
+      <p><b>O que faz:</b> acelera um trecho e volta ao normal, aquele efeito "vupt" dos vídeos de criador. Funciona melhor em trechos <b>sem fala</b>, como você entrando na cena ou preparando um prato.</p>
+      <div class="copiar"><p>Acelera o trecho do começo em que eu entro na cozinha, sem fala.</p><button type="button">Copiar</button></div>
+
+      <h3>Luz no ritmo da música</h3>
+      <p><b>O que faz:</b> a imagem dá pulsos de luz nas batidas da música, e os emojis e as imagens de apoio entram no ritmo. Só funciona quando o vídeo tem música.</p>
+      <div class="copiar"><p>Faz a imagem pulsar no ritmo da música.</p><button type="button">Copiar</button></div>
+
+      <h3>Clarão nos cortes</h3>
+      <p><b>O que faz:</b> um clarão rápido em cada corte, que dá energia e prende a atenção.</p>
+      <div class="copiar"><p>Coloca um clarão rápido em cada corte.</p><button type="button">Copiar</button></div>
+
+      <h3>Congelar a imagem com um texto</h3>
+      <p><b>O que faz:</b> a imagem para por um instante, com som de foto, e aparece uma palavra em destaque. Ótimo para começar o vídeo ou apresentar um alimento.</p>
+      <div class="copiar"><p>Congela a imagem no começo com a palavra ATENÇÃO.</p><button type="button">Copiar</button></div>
+
+      <h3>Setas, círculos e contadores</h3>
+      <p><b>O que faz:</b> desenha uma seta ou um círculo apontando algo na tela, ou um número que conta até o valor, como "-5 kg" ou "30 g de proteína". O Claude olha a prévia para acertar a posição.</p>
+      <div class="copiar"><p>Coloca uma seta apontando para o prato quando eu falo dele.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>Coloca um contador "-5 kg" quando eu falo do resultado.</p><button type="button">Copiar</button></div>
+
+      <h3>Imagens de apoio automáticas (B-roll)</h3>
+      <p><b>O que faz:</b> você manda uma pasta com fotos e vídeos curtos, e cada um entra no vídeo quando você fala do assunto. Fotos entram com um zoom lento; vídeos, com uma transição suave.</p>
+      <p><b>Importante:</b> o nome de cada arquivo precisa ser o assunto. Por exemplo: <code>salada.jpg</code>, <code>consultorio.mp4</code>, <code>whey.jpg</code>. Se o arquivo se chamar <code>IMG_4521.jpg</code>, o Claude não sabe quando usar.</p>
+      <div class="copiar"><p>Usa as fotos desta pasta como imagens de apoio quando eu falar do assunto.</p><button type="button">Copiar</button></div>
+
+      <h3>Tela dividida e janelinha no canto</h3>
+      <p><b>O que faz:</b> junta dois vídeos ao mesmo tempo: lado a lado (tela dividida) ou um pequeno no canto (picture-in-picture). Bom para mostrar você e o prato, ou você reagindo a outro vídeo seu.</p>
+      <div class="copiar"><p>Junta com este vídeo em tela dividida.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>Coloca este vídeo numa janelinha no canto de cima.</p><button type="button">Copiar</button></div>
+
+      <h3>Clone: você duas vezes na mesma cena</h3>
+      <p><b>O que faz:</b> junta dois vídeos para aparecerem duas de você conversando, por exemplo.</p>
+      <p><b>Como gravar:</b> apoie o celular num tripé ou numa pilha de livros, <b>sem mexer em nada</b>. Grave uma vez de um lado e outra vez do outro lado. Se o celular se mexer entre as gravações, o efeito não fica convincente.</p>
+      <div class="copiar"><p>Faz o efeito clone com estes dois vídeos.</p><button type="button">Copiar</button></div>
+
+      <h3>Transições de criador (entre dois ou mais vídeos)</h3>
+      <div class="tabela"><table>
+        <tr><th>Transição</th><th>Como fica</th></tr>
+        <tr><td>Clarão</td><td>Um flash rápido de luz entre um vídeo e outro</td></tr>
+        <tr><td>Chicote (whip)</td><td>Um giro rápido e borrado, como se a câmera virasse</td></tr>
+        <tr><td>Troca de roupa</td><td>Para o clássico do Instagram: grave duas vezes, na mesma pose, com roupas diferentes; o editor troca no momento certo</td></tr>
+      </table></div>
+      <div class="copiar"><p>Junta esses dois vídeos com a transição de troca de roupa.</p><button type="button">Copiar</button></div>
+    </section>
+
+    <section id="ia">
+      <h2>Efeitos com inteligência artificial</h2>
+      <p>Estes efeitos usam uma IA que roda no seu computador, de graça e sem internet. A IA analisa o vídeo quadro a quadro, então a edição fica <b>mais lenta</b>: num teste, um Reel de 1 minuto passou de 5 min 30 s para 7 min 25 s.</p>
+      <div class="dica"><b>Para dar certo:</b> funciona melhor com uma pessoa só no vídeo, bem iluminada, e com a roupa de cor diferente do fundo.</div>
+
+      <h3>Fundo desfocado atrás de você (modo retrato)</h3>
+      <p><b>O que faz:</b> deixa você nítida e o fundo desfocado, como no modo retrato do celular, sem precisar de tela verde.</p>
+      <div class="copiar"><p>Desfoca o fundo atrás de mim.</p><button type="button">Copiar</button></div>
+
+      <h3>Trocar o cenário sem tela verde</h3>
+      <p><b>O que faz:</b> troca o fundo por uma foto (por exemplo, do consultório) ou pela cor da sua marca. A luz em você continua a da gravação original.</p>
+      <div class="copiar"><p>Troca o fundo por esta foto do consultório.</p><button type="button">Copiar</button></div>
+      <div class="copiar"><p>Coloca o fundo na cor da minha marca.</p><button type="button">Copiar</button></div>
+
+      <h3>Texto grande atrás de você</h3>
+      <p><b>O que faz:</b> uma palavra enorme aparece entre você e o fundo, como se estivesse atrás de você. Muito usado no começo de Reels.</p>
+      <div class="copiar"><p>Escreve SAÚDE bem grande atrás de mim no começo.</p><button type="button">Copiar</button></div>
+
+      <h3>Emoji ou texto que acompanha o seu rosto</h3>
+      <p><b>O que faz:</b> coloca um emoji ou uma palavra que segue a sua cabeça enquanto você se mexe.</p>
+      <div class="copiar"><p>Coloca uma lâmpada 💡 em cima da minha cabeça quando eu falo da dica.</p><button type="button">Copiar</button></div>
+
+      <h3>Borrar um rosto que se mexe</h3>
+      <p><b>O que faz:</b> borra o rosto e acompanha o movimento. Útil para preservar paciente ou criança.</p>
+      <div class="copiar"><p>Borra o rosto da paciente.</p><button type="button">Copiar</button></div>
+
+      <h3>Faíscas saindo do dedo</h3>
+      <p><b>O que faz:</b> faíscas e brilho saem da ponta do seu dedo, como mágica. A IA acompanha a sua mão, então ela precisa estar visível nesse trecho. É um efeito estilizado: fogo realista ainda não é possível de graça.</p>
+      <div class="copiar"><p>Coloca faíscas saindo do meu dedo quando eu aponto para a câmera.</p><button type="button">Copiar</button></div>
+
+      <h3>Foto virando vídeo 3D</h3>
+      <p><b>O que faz:</b> transforma uma foto num vídeo curto com movimento de profundidade: você ou o produto na frente, o fundo se mexendo atrás. Bom para story com foto de prato ou de você.</p>
+      <div class="copiar"><p>Transforma esta foto num vídeo 3D para o story.</p><button type="button">Copiar</button></div>
+    </section>
+
 
 
     <section id="formatos">
@@ -706,6 +828,8 @@
         <tr><th>O que está acontecendo</th><th>Tempo aproximado</th></tr>
         <tr><td>Instalação (só na primeira vez)</td><td>Cerca de 10 minutos</td></tr>
         <tr><td>Reel de 1 minuto com legenda e música</td><td>3 a 5 minutos</td></tr>
+        <tr><td>Reel de 1 minuto no pacote influencer, com capa</td><td>Cerca de 5 min 30 s</td></tr>
+        <tr><td>O mesmo Reel com fundo desfocado por IA</td><td>Cerca de 7 min 30 s</td></tr>
         <tr><td>Ajuste num vídeo já editado</td><td>Mais rápido que a primeira edição</td></tr>
         <tr><td>Assistir uma live ou aula longa</td><td>Um quarto à metade da duração (43 min de palestra: 17 min)</td></tr>
         <tr><td>Primeira remoção de fundo de foto</td><td>Download de cerca de 170 MB, uma vez só</td></tr>
@@ -754,6 +878,9 @@
         <li><b>Pode errar e repetir a frase.</b> Faça uma pausa, repita e depois peça: "tira o trecho em que eu repito [tal frase]".</li>
         <li><b>Use luz de frente</b> (uma janela na sua frente, não atrás), em vídeos e fotos.</li>
         <li><b>Em lives e palestras, mantenha o rosto visível.</b> O recorte vertical segue o maior rosto do quadro.</li>
+        <li><b>Para imagens de apoio,</b> dê a cada foto o nome do assunto: <code>salada.jpg</code>, <code>whey.jpg</code>, <code>consultorio.mp4</code>.</li>
+        <li><b>Para o efeito clone,</b> apoie o celular num tripé e não mexa nele entre as duas gravações.</li>
+        <li><b>Para os efeitos com IA,</b> grave sozinha no quadro, com luz de frente e roupa de cor diferente do fundo.</li>
         <li><b>Para tirar o fundo de uma foto,</b> prefira um fundo que contraste com você ou com o prato.</li>
       </ul>
     </section>
@@ -772,6 +899,8 @@
         <tr><td>Formato 16:9</td><td>Vídeo deitado, como na TV e no YouTube.</td></tr>
         <tr><td>Legenda gravada</td><td>Legenda que já faz parte da imagem do vídeo, porque foi colocada por outro app. Não dá para tirar depois.</td></tr>
         <tr><td>Transcrição</td><td>Quando o Claude "escuta" o vídeo e escreve tudo o que foi falado. É assim que ele faz a legenda e acha os cortes.</td></tr>
+        <tr><td>B-roll</td><td>Imagens de apoio que aparecem por cima da sua fala, como a foto do prato de que você está falando.</td></tr>
+        <tr><td>Picture-in-picture</td><td>Um vídeo pequeno numa janelinha no canto de outro vídeo.</td></tr>
         <tr><td>Fundo verde</td><td>Um pano ou parede verde atrás de você, que o editor troca por outra imagem.</td></tr>
         <tr><td>Prévia</td><td>Uma imagem com quadros do vídeo pronto, que o Claude confere antes de entregar.</td></tr>
         <tr><td>Kit da marca</td><td>Suas cores, logo, fonte, nome e @, guardados para entrar sozinhos em tudo que você editar.</td></tr>
@@ -782,18 +911,20 @@
 
     <section id="faq">
       <h2>Perguntas frequentes e limites</h2>
-      <details><summary>Dá para desfocar o fundo atrás de mim, como no modo retrato?</summary><div><p>Em fotos, sim: peça "desfoca o fundo dessa foto". Em vídeos, ainda não. No vídeo, peça uma vinheta (bordas escurecidas), um estilo de cor, ou grave com fundo verde e peça para trocar o fundo.</p></div></details>
+      <details><summary>Dá para desfocar o fundo atrás de mim, como no modo retrato?</summary><div><p>Sim, em vídeos e em fotos: peça "desfoca o fundo atrás de mim". No vídeo, a edição fica mais lenta, porque a IA analisa quadro a quadro. O recorte é feito em pessoas: um objeto que você segura pode ficar desfocado junto com o fundo, e cabelo solto contra um fundo parecido pode ficar com a borda imperfeita.</p></div></details>
       <details><summary>O Estúdio cria imagens do zero, como a foto de um prato?</summary><div><p>Não. Ele edita os vídeos e as fotos que você fornece.</p></div></details>
       <details><summary>Posso editar fotos de pacientes?</summary><div><p>Pode, mas publicar foto de paciente identificável, de avaliação corporal ou de antes e depois exige autorização por escrito do paciente. O CFN também restringe o uso de antes e depois. O Claude vai lembrar você disso.</p></div></details>
       <details><summary>Posso colocar uma música famosa ou que está em alta?</summary><div><p>Não dentro do vídeo. Música famosa no arquivo pode fazer o Instagram silenciar ou bloquear o Reel. Adicione a música pelo próprio Instagram na hora de postar. As músicas da biblioteca NutriAcademy são de domínio público (licença CC0) e podem ser usadas à vontade, inclusive em anúncios.</p></div></details>
-      <details><summary>Quanto tempo demora?</summary><div><p>Depende do computador e do pedido. No Mac de teste: um Reel de 1 minuto com legenda e música levou de 3 a 5 minutos; transcrever um vídeo longo leva de um quarto à metade da duração dele (43 minutos de palestra levaram 17); tirar o fundo de uma foto leva de 5 a 30 segundos. Estabilizar vídeo tremido deixa a edição mais lenta. Ajustes no mesmo vídeo saem mais rápido, porque a transcrição fica salva.</p></div></details>
+      <details><summary>Quanto tempo demora?</summary><div><p>Depende do computador e do pedido. No Mac de teste: um Reel de 1 minuto com legenda e música levou de 3 a 5 minutos, e com o pacote influencer completo e a capa, cerca de 5 min 30 s; os efeitos com IA somam uns 2 minutos; transcrever um vídeo longo leva de um quarto à metade da duração dele (43 minutos de palestra levaram 17); tirar o fundo de uma foto leva de 5 a 30 segundos. Estabilizar vídeo tremido deixa a edição mais lenta. Ajustes no mesmo vídeo saem mais rápido, porque a transcrição fica salva.</p></div></details>
       <details><summary>Na minha palestra o recorte mostrou alguém da plateia.</summary><div><p>Acontece em gravações com várias câmeras: o recorte segue o maior rosto do quadro. Peça outro trecho ou peça para mostrar o quadro inteiro com fundo desfocado.</p></div></details>
+      <details><summary>Dá para colocar fogo saindo da mão ou trocar de roupa com o vídeo rolando?</summary><div><p>Do jeito "mágico", não: esses efeitos exigem serviços de IA pagos por segundo de vídeo. De graça, você tem as faíscas saindo do dedo e a transição de troca de roupa, que junta duas gravações na mesma pose.</p></div></details>
+      <details><summary>O efeito clone ficou estranho.</summary><div><p>O celular precisa ficar parado no mesmo lugar nas duas gravações, num tripé ou apoiado. Se ele se mexer, as duas metades não se encaixam.</p></div></details>
       <details><summary>Funciona no celular ou no site do Claude?</summary><div><p>Não. Só no app do Claude no computador, na aba Code.</p></div></details>
       <details><summary>A legenda errou uma palavra. E agora?</summary><div><p>Peça a correção (veja <a href="#video">Corrigir palavra errada na legenda</a>). Nomes de marca e termos técnicos são os que mais erram. Peça para o Claude guardar a correção e ela vale para os próximos vídeos.</p></div></details>
       <details><summary>O meu arquivo original é alterado?</summary><div><p>Não. O Estúdio sempre cria arquivos novos: <code>_reel</code> no nome dos vídeos e a pasta <b>editadas</b> para as fotos.</p></div></details>
       <details><summary>O fundo verde não sumiu direito.</summary><div><p>A troca de fundo verde no vídeo só funciona bem com fundo verde (ou azul) liso, sem dobras e bem iluminado.</p></div></details>
       <details><summary>A estabilização e a redução de ruído resolvem tudo?</summary><div><p>Não. A estabilização melhora tremidos leves. A redução de ruído limpa chiado e ar-condicionado, mas obra, trânsito e música alta continuam aparecendo.</p></div></details>
-      <details><summary>Quanto espaço o Estúdio ocupa?</summary><div><p>Cerca de 1,5 a 2 GB. A maior parte fica numa pasta oculta chamada <code>.editor-reels</code>, dentro da sua pasta de usuário; o resto são os modelos de transcrição e de remoção de fundo. As músicas e o modelo de remoção de fundo são baixados só quando você usa. Para a instalação, deixe uns 3 GB livres.</p></div></details>
+      <details><summary>Quanto espaço o Estúdio ocupa?</summary><div><p>Cerca de 2 a 2,3 GB. A maior parte fica numa pasta oculta chamada <code>.editor-reels</code>, dentro da sua pasta de usuário; o resto são os modelos de transcrição e de remoção de fundo. As músicas e o modelo de remoção de fundo são baixados só quando você usa. Para a instalação, deixe uns 3 GB livres.</p></div></details>
       <details><summary>Deu um erro que eu não entendi.</summary><div><p>Peça ao Claude: "explica o erro em português simples e tenta resolver". Se não resolver, mande um print da conversa para a equipe NutriAcademy.</p></div></details>
     </section>
 
@@ -801,7 +932,7 @@
       <h2>Cola rápida: os 10 pedidos mais usados</h2>
       <p>Guarde esta lista. Ela resolve a maior parte do dia a dia.</p>
       <ol class="passos">
-        <li>"Edita esse vídeo para o Reels com legenda, música calma, zoom de ênfase e capa com o título [título]."</li>
+        <li>"Edita no estilo de influencer: legenda pulando, emojis, efeitos sonoros e zoom nas palavras importantes, com música animada e capa com o título [título]."</li>
         <li>"Troca a música por outra do mesmo clima."</li>
         <li>"Na legenda saiu [errado], o certo é [certo]. Corrige e guarda para os próximos vídeos."</li>
         <li>"Deixa a legenda maior e um pouco mais para cima."</li>
