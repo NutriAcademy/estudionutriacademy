@@ -5,31 +5,34 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Estúdio NutriAcademy — Guia | NutriAcademy</title>
 <meta name="description" content="Como instalar e usar o Estúdio NutriAcademy na aba Code do Claude: vídeos, Reels de lives e aulas, capas, fotos e kit da marca.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b1b1b'/%3E%3Cpath d='M11 8l10 8-10 8' stroke='%23BDA958' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23175b63'/%3E%3Cpath d='M11 8l10 8-10 8' stroke='%239fe0e2' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,600;0,800;1,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root {
-    --preto: #1b1b1b;
-    --preto-2: #262626;
+    --preto: #175b63;
+    --preto-2: #193745;
     --branco: #ffffff;
-    --dourado: #bda958;
-    --dourado-escuro: #8f7d36;
-    --dourado-claro: #f6f1de;
-    --texto: #1b1b1b;
-    --texto-2: #555048;
-    --fundo: #fbfaf6;
+    --dourado: #0594ab;
+    --dourado-escuro: #175b63;
+    --dourado-claro: #e3f3f3;
+    --claro: #9fe0e2;
+    --texto: #193745;
+    --texto-2: #4c6f74;
+    --fundo: #f5fafa;
     --cartao: #ffffff;
-    --linha: #e7e2d2;
-    --codigo: #1b1b1b;
-    --codigo-texto: #f3efe2;
+    --linha: #d3e6e6;
+    --codigo: #193745;
+    --codigo-texto: #eaf7f7;
+    --degrade: linear-gradient(160deg, #0594ab 0%, #278785 45%, #2e534b 100%);
+    --faixa: linear-gradient(90deg, #188d95 0%, #2d4e47 100%);
   }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; scroll-padding-top: 84px; }
   body {
     margin: 0; background: var(--fundo); color: var(--texto);
-    font: 400 17px/1.65 "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+    font: 400 17px/1.65 "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif;
     -webkit-font-smoothing: antialiased;
   }
   a { color: var(--dourado-escuro); text-underline-offset: 3px; }
@@ -124,7 +127,7 @@
     content: ""; position: absolute; left: 16px; top: 16px; width: 22px; height: 22px; border-radius: 6px;
     border: 2px solid var(--dourado); background: var(--branco);
   }
-  .checklist li.marcado::before { background: var(--dourado) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12l5 5 9-10' stroke='%231b1b1b' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat; }
+  .checklist li.marcado::before { background: var(--dourado) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12l5 5 9-10' stroke='%23ffffff' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat; }
   .checklist li { cursor: pointer; user-select: none; }
 
   .dica {
@@ -140,7 +143,7 @@
   }
   .copiar p { margin: 0; padding-right: 92px; white-space: pre-wrap; word-break: break-word; }
   .copiar button {
-    position: absolute; top: 12px; right: 12px; font: 600 13px "Poppins", sans-serif; cursor: pointer;
+    position: absolute; top: 12px; right: 12px; font: 600 13px "Montserrat", sans-serif; cursor: pointer;
     background: var(--dourado); color: var(--preto); border: 0; border-radius: 8px; padding: 7px 12px;
   }
   .copiar button:hover { background: var(--branco); }
@@ -219,13 +222,44 @@
   .msg.voce b { color: var(--dourado); }
   .msg.claude { justify-self: start; background: var(--cartao); border: 1px solid var(--linha); border-bottom-left-radius: 4px; }
   .msg.claude b { color: var(--dourado-escuro); }
+
+  /* Identidade visual NutriAcademy PRO */
+  h2 { color: var(--preto); }
+  .topo { background: var(--faixa); border-bottom: 0; box-shadow: 0 2px 12px rgba(25,55,69,.18); }
+  .topo .baixar-mini { background: var(--branco); color: var(--preto-2); }
+  .topo .baixar-mini:hover { background: var(--claro); }
+  .capa { background: var(--degrade); }
+  .selo { color: var(--branco); border-color: rgba(255,255,255,.75); }
+  .capa h1 { font-style: normal; font-weight: 800; letter-spacing: .01em; }
+  .capa h1 span { color: var(--claro); }
+  .capa p { color: #e6f5f5; }
+  .nota-capa { color: #cdeaea; }
+  .btn { border-color: var(--branco); }
+  .btn-principal { background: var(--branco); color: var(--preto-2); }
+  .btn-principal:hover { background: var(--claro); border-color: var(--claro); color: var(--preto-2); }
+  .btn-sec:hover { color: var(--claro); border-color: var(--claro); }
+  .novidades li { border-color: rgba(255,255,255,.35); background: rgba(255,255,255,.07); color: #eaf7f7; }
+  .novidades b { color: var(--branco); }
+  .num { background: var(--degrade); color: var(--branco); font-style: normal; }
+  .dica { background: var(--preto); }
+  .dica b { color: var(--claro); }
+  .copiar { border-left-color: var(--claro); }
+  .copiar button { background: var(--branco); color: var(--preto-2); }
+  .copiar button:hover { background: var(--claro); }
+  .baixar-card .btn { border-color: var(--preto); background: var(--preto); color: var(--branco); }
+  .baixar-card .btn:hover { background: var(--dourado); border-color: var(--dourado); color: var(--branco); }
+  .tabela th { background: var(--faixa); color: var(--branco); }
+  .msg.voce b { color: var(--claro); }
+  footer { background: var(--faixa); color: #d6eeee; }
+  footer a { color: var(--branco); }
+  @media (max-width: 600px) { .tabela td:first-child { background: var(--preto); color: var(--branco); } }
 </style>
 </head>
 <body>
 
 <header class="topo">
   <div class="topo-inner">
-    <a href="#inicio" aria-label="NutriAcademy — início"><img src="logo-nutriacademy.png" alt="NutriAcademy"></a>
+    <a href="#inicio" aria-label="NutriAcademy — início"><img src="logo-nutriacademy.png?v=2" alt="NutriAcademy"></a>
     <a class="baixar-mini" href="estudio-nutriacademy.zip" download>Baixar a Skill</a>
   </div>
 </header>
@@ -786,7 +820,7 @@
 
 <footer>
   <div class="inner">
-    <img src="logo-nutriacademy.png" alt="NutriAcademy">
+    <img src="logo-nutriacademy.png?v=2" alt="NutriAcademy">
     <span>Músicas e licenças: <a href="https://github.com/NutriAcademy/estudionutriacademy/tree/main/musicas" target="_blank" rel="noopener">biblioteca NutriAcademy (CC0)</a> · <a href="https://code.claude.com/docs/en/skills" target="_blank" rel="noopener">Documentação do Claude Code</a></span>
   </div>
 </footer>
